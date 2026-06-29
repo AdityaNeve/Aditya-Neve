@@ -281,11 +281,11 @@ React.js • Node.js • Express.js • MongoDB • Python • AI/ML
 
 🏆 Second - State- Level Project Competition in AI & Cybersecurity Domain
 
-🏆 First - Pyth-On Challenge
+🏆 Winner - Pyth-On Challenge
 
-🏆 First - Poster Competition
+🏆 Winner - Poster Competition
 
-🏆 First - Quiz Competition LogicLeap2K24
+🏆 Winner - Quiz Competition LogicLeap2K24
 
 🏅 Finalist - Sinhagad Techtonic 
 
